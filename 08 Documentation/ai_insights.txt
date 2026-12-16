@@ -1,0 +1,15 @@
+
+AI GOVERNANCE FALLBACK
+----------------------------------------
+Generated: 2026-12-16 14:12:24
+
+STATUS:
+AI INSIGHTS UNAVAILABLE OR REJECTED
+
+RECOMMENDATION:
+Refer to the monitoring agent report.
+
+GOVERNANCE:
+No rejected AI explanation will be displayed.
+Human oversight remains required.
+----------------------------------------

@@ -1,0 +1,1514 @@
+[
+    {
+        "period": "2026-12-16T19",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "52596",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-16T18",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "54551",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-16T17",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "56825",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-16T16",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "59350",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-16T15",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "61788",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-16T14",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "63910",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-16T13",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "63187",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-16T12",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "59497",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-16T11",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "56442",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-16T10",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "55231",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-16T09",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "54900",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-16T08",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "54983",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-16T07",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "55388",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-16T06",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "56319",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-16T05",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "57849",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-16T04",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "59251",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-16T03",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "59503",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-16T02",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "58938",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-16T01",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "57896",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-16T00",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "55275",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-15T23",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "52569",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-15T22",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "52058",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-15T21",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "52231",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-15T20",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "52920",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-15T19",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "54133",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-15T18",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "55878",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-15T17",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "58338",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-15T16",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "60987",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-15T15",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "63077",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-15T14",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "64600",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-15T13",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "63924",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-15T12",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "60337",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-15T11",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "57332",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-15T10",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "55765",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-15T09",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "55149",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-15T08",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "54913",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-15T07",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "55493",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-15T06",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "56833",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-15T05",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "58529",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-15T04",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "60290",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-15T03",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "60912",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-15T02",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "60620",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-15T01",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "59847",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-15T00",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "57309",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-14T23",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "54879",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-14T22",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "54000",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-14T21",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "53982",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-14T20",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "54633",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-14T19",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "55292",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-14T18",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "56471",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-14T17",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "57821",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-14T16",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "59032",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-14T15",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "60026",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-14T14",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "60418",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-14T13",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "58385",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-14T12",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "54339",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-14T11",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "51410",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-14T10",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "49985",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-14T09",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "49404",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-14T08",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "49472",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-14T07",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "50154",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-14T06",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "51508",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-14T05",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "53249",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-14T04",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "55165",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-14T03",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "56327",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-14T02",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "56795",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-14T01",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "56829",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-14T00",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "55810",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-13T23",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "54465",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-13T22",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "53762",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-13T21",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "53061",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-13T20",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "52683",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-13T19",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "52572",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-13T18",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "52200",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-13T17",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "51293",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-13T16",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "50563",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-13T15",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "49149",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-13T14",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "47582",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-13T13",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "46273",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-13T12",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "45218",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-13T11",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "44760",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-13T10",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "44455",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-13T09",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "44862",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-13T08",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "45614",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-13T07",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "46661",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-13T06",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "47898",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-13T05",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "49416",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-13T04",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "50544",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-13T03",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "51317",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-13T02",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "51859",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-13T01",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "52398",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-13T00",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "52283",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-12T23",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "51653",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-12T22",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "51311",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-12T21",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "50786",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-12T20",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "50491",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-12T19",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "50162",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-12T18",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "50028",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-12T17",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "49993",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-12T16",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "49903",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-12T15",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "49682",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-12T14",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "48929",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-12T13",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "47798",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-12T12",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "46524",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-12T11",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "45772",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-12T10",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "45503",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-12T09",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "45788",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-12T08",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "46491",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-12T07",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "47491",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-12T06",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "48922",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-12T05",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "50496",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-12T04",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "51819",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-12T03",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "52476",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-12T02",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "52843",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-12T01",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "53325",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-12T00",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "52766",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-11T23",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "51429",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-11T22",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "51184",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-11T21",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "51199",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-11T20",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "51416",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-11T19",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "51800",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-11T18",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "52786",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-11T17",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "54299",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-11T16",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "56301",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-11T15",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "58351",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-11T14",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "59430",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-11T13",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "58109",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-11T12",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "54564",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-11T11",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "52082",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-11T10",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "50582",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-11T09",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "50278",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-11T08",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "50317",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-11T07",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "50702",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-11T06",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "51678",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-11T05",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "53043",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-11T04",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "54079",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-11T03",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "54489",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-11T02",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "54388",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-11T01",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "54074",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-11T00",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "52429",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-10T23",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "50868",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-10T22",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "50451",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-10T21",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "50347",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-10T20",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "50588",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-10T19",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "50981",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-10T18",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "51963",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-10T17",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "53349",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-10T16",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "54814",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-10T15",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "56265",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-10T14",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "57439",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-10T13",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "55953",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-10T12",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "52673",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-10T11",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "50209",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-10T10",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "49159",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-10T09",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "48986",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-10T08",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "49172",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-10T07",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "49590",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-10T06",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "50647",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-10T05",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "52375",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-10T04",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "53890",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-10T03",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "54454",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-10T02",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "54318",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-10T01",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "54439",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-10T00",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "52789",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-09T23",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "51137",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-09T22",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "50470",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-09T21",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "50354",
+        "value-units": "megawatthours"
+    },
+    {
+        "period": "2026-12-09T20",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "50825",
+        "value-units": "megawatthours"
+    }
+]
